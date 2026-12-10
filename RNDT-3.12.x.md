@@ -1,6 +1,6 @@
 # RNDT v2.0 — Implementazione in GeoNetwork 3.x
 
-> **Nota sulla provenienza di questo documento.** Questo file è la trasposizione in Markdown del documento *“RNDT v2.0 — Implementazione in GeoNetwork 3.10.x”*, Ing. Emanuele Tajariol, GeoSolutions SAS, 18/09/2020, versione 1.00 ([PDF](docs/RNDT-2.0-Implementazione-GeoNetwork-3.10.x.pdf), [Google Doc](https://docs.google.com/document/d/1iYwASs_MbuLAmhsfEvuuh1yp0Q9NUZD3h0vM8Cdy8WI/edit)).
+> **Nota sulla provenienza di questo documento.** Questo file è la trasposizione in Markdown del documento *“RNDT v2.0 — Implementazione in GeoNetwork 3.10.x”*, Ing. Emanuele Tajariol, GeoSolutions SAS, 18/09/2020, versione 1.00 ([PDF](https://raw.githubusercontent.com/wiki/metadata101/iso19139.rndt/docs/RNDT-2.0-Implementazione-GeoNetwork-3.10.x.pdf), [Google Doc](https://docs.google.com/document/d/1iYwASs_MbuLAmhsfEvuuh1yp0Q9NUZD3h0vM8Cdy8WI/edit)).
 >
 > Il contenuto è riportato fedelmente. Il documento originale fu scritto per la serie **3.10.x**; il plugin è stato successivamente allineato a **3.12.12** (`pom.xml` → parent `org.geonetwork-opensource.schemas:schemas:3.12.12`), e il nome di questo file riflette tale allineamento. Dove l’originale raccomanda esplicitamente la 3.10.6 la raccomandazione è lasciata com’era, con una nota.
 >
