@@ -49,9 +49,7 @@ Questo documento contiene alcune note relative all’implementazione di RNDT pub
 - Regole tecniche RNDT: <https://geodati.gov.it/geoportale/regole-tecniche-rndt> — in particolare le linee guida seguite in questa implementazione.
 - Pagina dei documenti costituenti il Manuale RNDT: <https://geodati.gov.it/geoportale/manuale-rndt> — in particolare la *“Guida operativa alla compilazione dei metadati RNDT — v.3.0”*.
 - Note sulle principali modifiche apportate allo standard RNDT dalla versione precedente alla 2.0: [Modifiche RNDT2011 → RNDT 2.0](Modifiche-RNDT2011-RNDT2.0) ([foglio originale](https://docs.google.com/spreadsheets/d/1tnabaCaYXNx2VgC5pkETP_-pIZKo9jk8JcINMt32AUM/edit))
-- Diagramma su come vengono gestiti i codici ([originale](https://docs.google.com/drawings/d/1SSWctR-ThDTHnqcCWfXEGUzad-k6JvGXhkx7q7EIi2I)):
-
-  ![Diagramma della gestione dei codici](images/312-diagramma-codici.png)
+- [Diagramma su come vengono gestiti i codici](images/312-diagramma-codici.png) ([originale](https://docs.google.com/drawings/d/1SSWctR-ThDTHnqcCWfXEGUzad-k6JvGXhkx7q7EIi2I))
 
 ### Nota sulle versioni
 
